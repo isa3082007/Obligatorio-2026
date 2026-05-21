@@ -1,0 +1,224 @@
+{
+    "estadios": [
+        {"ciudad" : "New York / New Jersey",    "nombre" : "MetLife Stadium",           "capacidad" : 82500},
+        {"ciudad" : "Los Angeles",              "nombre" : "SoFi Stadium",              "capacidad" : 70000},
+        {"ciudad" : "Dallas",                   "nombre" : "AT&T Stadium",              "capacidad" : 94000},
+        {"ciudad" : "Atlanta",                  "nombre" : "Mercedes-Benz Stadium",     "capacidad" : 75000},
+        {"ciudad" : "San Francisco",            "nombre" : "Levi's Stadium",            "capacidad" : 71000},
+        {"ciudad" : "Seattle",                  "nombre" : "Lumen Field",               "capacidad" : 69000},
+        {"ciudad" : "Toronto",                  "nombre" : "BMO Field",                 "capacidad" : 45000},
+        {"ciudad" : "Vancouver",                "nombre" : "BC Place",                  "capacidad" : 54000},
+        {"ciudad" : "Ciudad de México",         "nombre" : "Estadio Azteca",            "capacidad" : 83000},
+        {"ciudad" : "Guadalajara",              "nombre" : "Estadio Akron",             "capacidad" : 48000},
+        {"ciudad" : "Monterrey",                "nombre" : "Estadio BBVA",              "capacidad" : 53500},
+        {"ciudad" : "Kansas City",              "nombre" : "Arrowhead Stadium",         "capacidad" : 73000},
+        {"ciudad" : "Philadelphia",             "nombre" : "Lincoln Financial Field",   "capacidad" : 69000},
+        {"ciudad" : "Houston",                  "nombre" : "NRG Stadium",               "capacidad" : 72220},
+        {"ciudad" : "Boston",                   "nombre" : "Gillette Stadium",          "capacidad" : 65000},
+        {"ciudad" : "Miami",                    "nombre" : "Hard Rock Stadium",         "capacidad" : 65000}
+    ],
+
+    "fases": [
+        {"nombre" : "Fase de Grupos",   "factor_asistencia" : 0.96},
+        {"nombre" : "Dieciseisavos de Final",  "factor_asistencia" : 0.97},
+        {"nombre" : "Octavos de Final", "factor_asistencia" : 0.98},
+        {"nombre" : "Cuartos de Final", "factor_asistencia" : 0.99},
+        {"nombre" : "Semifinales",      "factor_asistencia" : 1.0},
+        {"nombre" : "Tercer Puesto",    "factor_asistencia" : 0.97},
+        {"nombre" : "Final",            "factor_asistencia" : 1.0}
+    ],
+
+    "equipos": [
+        {"nombre" : "México",               "codigo_fifa" : "MEX", "factor_asistencia" : 0.95},
+        {"nombre" : "Sudáfrica",            "codigo_fifa" : "RSA", "factor_asistencia" : 0.3},
+        {"nombre" : "Corea del Sur",        "codigo_fifa" : "KOR", "factor_asistencia" : 0.35},
+        {"nombre" : "Rep. Checa",           "codigo_fifa" : "CZE", "factor_asistencia" : 0.3},
+        {"nombre" : "Canadá",               "codigo_fifa" : "CAN", "factor_asistencia" : 0.7},
+        {"nombre" : "Bosnia y Herzegovina", "codigo_fifa" : "BIH", "factor_asistencia" : 0.25},
+        {"nombre" : "Catar",                "codigo_fifa" : "QAT", "factor_asistencia" : 0.15},
+        {"nombre" : "Suiza",                "codigo_fifa" : "SUI", "factor_asistencia" : 0.25},
+        {"nombre" : "Brasil",               "codigo_fifa" : "BRA", "factor_asistencia" : 0.9},
+        {"nombre" : "Marruecos",            "codigo_fifa" : "MAR", "factor_asistencia" : 0.4},
+        {"nombre" : "Haití",                "codigo_fifa" : "HAI", "factor_asistencia" : 0.1},
+        {"nombre" : "Escocia",              "codigo_fifa" : "SCO", "factor_asistencia" : 0.35},
+        {"nombre" : "Estados Unidos",       "codigo_fifa" : "USA", "factor_asistencia" : 1.0},
+        {"nombre" : "Paraguay",             "codigo_fifa" : "PAR", "factor_asistencia" : 0.3},
+        {"nombre" : "Australia",            "codigo_fifa" : "AUS", "factor_asistencia" : 0.35},
+        {"nombre" : "Turquía",              "codigo_fifa" : "TUR", "factor_asistencia" : 0.5},
+        {"nombre" : "Alemania",             "codigo_fifa" : "GER", "factor_asistencia" : 0.9},
+        {"nombre" : "Curazao",              "codigo_fifa" : "CUW", "factor_asistencia" : 0.1},
+        {"nombre" : "Costa de Marfil",      "codigo_fifa" : "CIV", "factor_asistencia" : 0.2},
+        {"nombre" : "Ecuador",              "codigo_fifa" : "ECU", "factor_asistencia" : 0.3},
+        {"nombre" : "Países Bajos",         "codigo_fifa" : "NED", "factor_asistencia" : 0.45},
+        {"nombre" : "Japón",                "codigo_fifa" : "JPN", "factor_asistencia" : 0.5},
+        {"nombre" : "Suecia",               "codigo_fifa" : "SWE", "factor_asistencia" : 0.3},
+        {"nombre" : "Túnez",                "codigo_fifa" : "TUN", "factor_asistencia" : 0.2},
+        {"nombre" : "Bélgica",              "codigo_fifa" : "BEL", "factor_asistencia" : 0.4},
+        {"nombre" : "Egipto",               "codigo_fifa" : "EGY", "factor_asistencia" : 0.3},
+        {"nombre" : "Irán",                 "codigo_fifa" : "IRN", "factor_asistencia" : 0.2},
+        {"nombre" : "Nueva Zelanda",        "codigo_fifa" : "NZL", "factor_asistencia" : 0.25},
+        {"nombre" : "España",               "codigo_fifa" : "ESP", "factor_asistencia" : 0.9},
+        {"nombre" : "Cabo Verde",           "codigo_fifa" : "CPV", "factor_asistencia" : 0.15},
+        {"nombre" : "Arabia Saudita",       "codigo_fifa" : "KSA", "factor_asistencia" : 0.45},
+        {"nombre" : "Uruguay",              "codigo_fifa" : "URU", "factor_asistencia" : 0.3},
+        {"nombre" : "Francia",              "codigo_fifa" : "FRA", "factor_asistencia" : 0.85},
+        {"nombre" : "Senegal",              "codigo_fifa" : "SEN", "factor_asistencia" : 0.3},
+        {"nombre" : "Irak",                 "codigo_fifa" : "IRQ", "factor_asistencia" : 0.2},
+        {"nombre" : "Noruega",              "codigo_fifa" : "NOR", "factor_asistencia" : 0.4},
+        {"nombre" : "Argentina",            "codigo_fifa" : "ARG", "factor_asistencia" : 0.9},
+        {"nombre" : "Argelia",              "codigo_fifa" : "ALG", "factor_asistencia" : 0.25},
+        {"nombre" : "Austria",              "codigo_fifa" : "AUT", "factor_asistencia" : 0.3},
+        {"nombre" : "Jordania",             "codigo_fifa" : "JOR", "factor_asistencia" : 0.15},
+        {"nombre" : "Portugal",             "codigo_fifa" : "POR", "factor_asistencia" : 0.85},
+        {"nombre" : "Rep. Dem. del Congo",  "codigo_fifa" : "COD", "factor_asistencia" : 0.2},
+        {"nombre" : "Uzbekistán",           "codigo_fifa" : "UZB", "factor_asistencia" : 0.15},
+        {"nombre" : "Colombia",             "codigo_fifa" : "COL", "factor_asistencia" : 0.6},
+        {"nombre" : "Inglaterra",           "codigo_fifa" : "ENG", "factor_asistencia" : 0.9},
+        {"nombre" : "Croacia",              "codigo_fifa" : "CRO", "factor_asistencia" : 0.4},
+        {"nombre" : "Ghana",                "codigo_fifa" : "GHA", "factor_asistencia" : 0.2},
+        {"nombre" : "Panamá",               "codigo_fifa" : "PAN", "factor_asistencia" : 0.3}
+    ],
+
+    "partidos": [
+
+        { "equipo1": "MEX", "equipo2": "RSA", "fecha": "2026-06-11", "estadio": "Ciudad de México", "fase": "Fase de Grupos" },
+        { "equipo1": "KOR", "equipo2": "CZE", "fecha": "2026-06-11", "estadio": "Guadalajara", "fase": "Fase de Grupos" },
+        
+        { "equipo1": "CAN", "equipo2": "BIH", "fecha": "2026-06-12", "estadio": "Toronto", "fase": "Fase de Grupos" },
+        { "equipo1": "USA", "equipo2": "PAR", "fecha": "2026-06-12", "estadio": "Los Angeles", "fase": "Fase de Grupos" },
+
+        { "equipo1": "QAT", "equipo2": "SUI", "fecha": "2026-06-13", "estadio": "San Francisco", "fase": "Fase de Grupos" },
+        { "equipo1": "BRA", "equipo2": "MAR", "fecha": "2026-06-13", "estadio": "New York / New Jersey", "fase": "Fase de Grupos" },
+        { "equipo1": "HAI", "equipo2": "SCO", "fecha": "2026-06-13", "estadio": "Boston", "fase": "Fase de Grupos" },
+        { "equipo1": "AUS", "equipo2": "TUR", "fecha": "2026-06-13", "estadio": "Vancouver", "fase": "Fase de Grupos" },
+
+        { "equipo1": "GER", "equipo2": "CUW", "fecha": "2026-06-14", "estadio": "Houston", "fase": "Fase de Grupos" },
+        { "equipo1": "NED", "equipo2": "JPN", "fecha": "2026-06-14", "estadio": "Dallas", "fase": "Fase de Grupos" },
+        { "equipo1": "CIV", "equipo2": "ECU", "fecha": "2026-06-14", "estadio": "Philadelphia", "fase": "Fase de Grupos" },
+        { "equipo1": "SWE", "equipo2": "TUN", "fecha": "2026-06-14", "estadio": "Monterrey", "fase": "Fase de Grupos" },
+
+        { "equipo1": "ESP", "equipo2": "CPV", "fecha": "2026-06-15", "estadio": "Atlanta", "fase": "Fase de Grupos" },
+        { "equipo1": "BEL", "equipo2": "EGY", "fecha": "2026-06-15", "estadio": "Seattle", "fase": "Fase de Grupos" },
+        { "equipo1": "KSA", "equipo2": "URU", "fecha": "2026-06-15", "estadio": "Miami", "fase": "Fase de Grupos" },
+        { "equipo1": "IRN", "equipo2": "NZL", "fecha": "2026-06-15", "estadio": "Los Angeles", "fase": "Fase de Grupos" },
+
+        { "equipo1": "FRA", "equipo2": "SEN", "fecha": "2026-06-16", "estadio": "New York / New Jersey", "fase": "Fase de Grupos" },
+        { "equipo1": "IRQ", "equipo2": "NOR", "fecha": "2026-06-16", "estadio": "Boston", "fase": "Fase de Grupos" },
+        { "equipo1": "ARG", "equipo2": "ALG", "fecha": "2026-06-16", "estadio": "Kansas City", "fase": "Fase de Grupos" },
+        { "equipo1": "AUT", "equipo2": "JOR", "fecha": "2026-06-16", "estadio": "San Francisco", "fase": "Fase de Grupos" },
+
+        { "equipo1": "POR", "equipo2": "COD", "fecha": "2026-06-17", "estadio": "Houston", "fase": "Fase de Grupos" },
+        { "equipo1": "ENG", "equipo2": "CRO", "fecha": "2026-06-17", "estadio": "Dallas", "fase": "Fase de Grupos" },
+        { "equipo1": "GHA", "equipo2": "PAN", "fecha": "2026-06-17", "estadio": "Toronto", "fase": "Fase de Grupos" },
+        { "equipo1": "UZB", "equipo2": "COL", "fecha": "2026-06-17", "estadio": "Ciudad de México", "fase": "Fase de Grupos" },
+
+        { "equipo1": "CZE", "equipo2": "RSA", "fecha": "2026-06-18", "estadio": "Atlanta", "fase": "Fase de Grupos" },
+        { "equipo1": "SUI", "equipo2": "BIH", "fecha": "2026-06-18", "estadio": "Los Angeles", "fase": "Fase de Grupos" },
+        { "equipo1": "CAN", "equipo2": "QAT", "fecha": "2026-06-18", "estadio": "Vancouver", "fase": "Fase de Grupos" },
+        { "equipo1": "MEX", "equipo2": "KOR", "fecha": "2026-06-18", "estadio": "Guadalajara", "fase": "Fase de Grupos" },
+
+        { "equipo1": "USA", "equipo2": "AUS", "fecha": "2026-06-19", "estadio": "Seattle", "fase": "Fase de Grupos" },
+        { "equipo1": "SCO", "equipo2": "MAR", "fecha": "2026-06-19", "estadio": "Boston", "fase": "Fase de Grupos" },
+        { "equipo1": "BRA", "equipo2": "HAI", "fecha": "2026-06-19", "estadio": "Philadelphia", "fase": "Fase de Grupos" },
+        { "equipo1": "TUR", "equipo2": "PAR", "fecha": "2026-06-19", "estadio": "San Francisco", "fase": "Fase de Grupos" },
+
+        { "equipo1": "NED", "equipo2": "SWE", "fecha": "2026-06-20", "estadio": "Houston", "fase": "Fase de Grupos" },
+        { "equipo1": "GER", "equipo2": "CIV", "fecha": "2026-06-20", "estadio": "Toronto", "fase": "Fase de Grupos" },
+        { "equipo1": "ECU", "equipo2": "CUW", "fecha": "2026-06-20", "estadio": "Kansas City", "fase": "Fase de Grupos" },
+        { "equipo1": "TUN", "equipo2": "JPN", "fecha": "2026-06-20", "estadio": "Monterrey", "fase": "Fase de Grupos" },
+
+        { "equipo1": "ESP", "equipo2": "KSA", "fecha": "2026-06-21", "estadio": "Atlanta", "fase": "Fase de Grupos" },
+        { "equipo1": "BEL", "equipo2": "IRN", "fecha": "2026-06-21", "estadio": "Los Angeles", "fase": "Fase de Grupos" },
+        { "equipo1": "URU", "equipo2": "CPV", "fecha": "2026-06-21", "estadio": "Miami", "fase": "Fase de Grupos" },
+        { "equipo1": "NZL", "equipo2": "EGY", "fecha": "2026-06-21", "estadio": "Vancouver", "fase": "Fase de Grupos" },
+
+        { "equipo1": "ARG", "equipo2": "AUT", "fecha": "2026-06-22", "estadio": "Dallas", "fase": "Fase de Grupos" },
+        { "equipo1": "FRA", "equipo2": "IRQ", "fecha": "2026-06-22", "estadio": "Philadelphia", "fase": "Fase de Grupos" },
+        { "equipo1": "NOR", "equipo2": "SEN", "fecha": "2026-06-22", "estadio": "New York / New Jersey", "fase": "Fase de Grupos" },
+        { "equipo1": "JOR", "equipo2": "ALG", "fecha": "2026-06-22", "estadio": "San Francisco", "fase": "Fase de Grupos" },
+
+        { "equipo1": "POR", "equipo2": "UZB", "fecha": "2026-06-23", "estadio": "Houston", "fase": "Fase de Grupos" },
+        { "equipo1": "ENG", "equipo2": "GHA", "fecha": "2026-06-23", "estadio": "Boston", "fase": "Fase de Grupos" },
+        { "equipo1": "PAN", "equipo2": "CRO", "fecha": "2026-06-23", "estadio": "Toronto", "fase": "Fase de Grupos" },
+        { "equipo1": "COL", "equipo2": "COD", "fecha": "2026-06-23", "estadio": "Guadalajara", "fase": "Fase de Grupos" },
+
+        { "equipo1": "SUI", "equipo2": "CAN", "fecha": "2026-06-24", "estadio": "Vancouver", "fase": "Fase de Grupos" },
+        { "equipo1": "BIH", "equipo2": "QAT", "fecha": "2026-06-24", "estadio": "Seattle", "fase": "Fase de Grupos" },
+        { "equipo1": "SCO", "equipo2": "BRA", "fecha": "2026-06-24", "estadio": "Miami", "fase": "Fase de Grupos" },
+        { "equipo1": "MAR", "equipo2": "HAI", "fecha": "2026-06-24", "estadio": "Atlanta", "fase": "Fase de Grupos" },
+        { "equipo1": "CZE", "equipo2": "MEX", "fecha": "2026-06-24", "estadio": "Ciudad de México", "fase": "Fase de Grupos" },
+        { "equipo1": "RSA", "equipo2": "KOR", "fecha": "2026-06-24", "estadio": "Monterrey", "fase": "Fase de Grupos" },
+
+        { "equipo1": "CUW", "equipo2": "CIV", "fecha": "2026-06-25", "estadio": "Philadelphia", "fase": "Fase de Grupos" },
+        { "equipo1": "ECU", "equipo2": "GER", "fecha": "2026-06-25", "estadio": "New York / New Jersey", "fase": "Fase de Grupos" },
+        { "equipo1": "JPN", "equipo2": "SWE", "fecha": "2026-06-25", "estadio": "Dallas", "fase": "Fase de Grupos" },
+        { "equipo1": "TUN", "equipo2": "NED", "fecha": "2026-06-25", "estadio": "Kansas City", "fase": "Fase de Grupos" },
+        { "equipo1": "TUR", "equipo2": "USA", "fecha": "2026-06-25", "estadio": "Los Angeles", "fase": "Fase de Grupos" },
+        { "equipo1": "PAR", "equipo2": "AUS", "fecha": "2026-06-25", "estadio": "San Francisco", "fase": "Fase de Grupos" },
+
+        { "equipo1": "NOR", "equipo2": "FRA", "fecha": "2026-06-26", "estadio": "Boston", "fase": "Fase de Grupos" },
+        { "equipo1": "SEN", "equipo2": "IRQ", "fecha": "2026-06-26", "estadio": "Toronto", "fase": "Fase de Grupos" },
+        { "equipo1": "CPV", "equipo2": "KSA", "fecha": "2026-06-26", "estadio": "Houston", "fase": "Fase de Grupos" },
+        { "equipo1": "URU", "equipo2": "ESP", "fecha": "2026-06-26", "estadio": "Guadalajara", "fase": "Fase de Grupos" },
+        { "equipo1": "EGY", "equipo2": "IRN", "fecha": "2026-06-26", "estadio": "Seattle", "fase": "Fase de Grupos" },
+        { "equipo1": "NZL", "equipo2": "BEL", "fecha": "2026-06-26", "estadio": "Vancouver", "fase": "Fase de Grupos" },
+
+        { "equipo1": "PAN", "equipo2": "ENG", "fecha": "2026-06-27", "estadio": "New York / New Jersey", "fase": "Fase de Grupos" },
+        { "equipo1": "CRO", "equipo2": "GHA", "fecha": "2026-06-27", "estadio": "Philadelphia", "fase": "Fase de Grupos" },
+        { "equipo1": "COL", "equipo2": "POR", "fecha": "2026-06-27", "estadio": "Miami", "fase": "Fase de Grupos" },
+        { "equipo1": "COD", "equipo2": "UZB", "fecha": "2026-06-27", "estadio": "Atlanta", "fase": "Fase de Grupos" },
+        { "equipo1": "ALG", "equipo2": "AUT", "fecha": "2026-06-27", "estadio": "Kansas City", "fase": "Fase de Grupos" },
+        { "equipo1": "JOR", "equipo2": "ARG", "fecha": "2026-06-27", "estadio": "Dallas", "fase": "Fase de Grupos" },
+
+        { "equipo1": "KOR", "equipo2": "CAN", "fecha": "2026-06-28", "estadio": "Los Angeles", "fase": "Dieciseisavos de Final" },
+
+        { "equipo1": "BRA", "equipo2": "NED", "fecha": "2026-06-29", "estadio": "Houston", "fase": "Dieciseisavos de Final" },
+        { "equipo1": "GER", "equipo2": "SCO", "fecha": "2026-06-29", "estadio": "Boston", "fase": "Dieciseisavos de Final" },
+        { "equipo1": "JPN", "equipo2": "MAR", "fecha": "2026-06-29", "estadio": "Monterrey", "fase": "Dieciseisavos de Final" },
+
+        { "equipo1": "CIV", "equipo2": "NOR", "fecha": "2026-06-30", "estadio": "Dallas", "fase": "Dieciseisavos de Final" },
+        { "equipo1": "FRA", "equipo2": "PAR", "fecha": "2026-06-30", "estadio": "New York / New Jersey", "fase": "Dieciseisavos de Final" },
+        { "equipo1": "MEX", "equipo2": "ECU", "fecha": "2026-06-30", "estadio": "Ciudad de México", "fase": "Dieciseisavos de Final" },
+
+        { "equipo1": "ENG", "equipo2": "COD", "fecha": "2026-07-01", "estadio": "Atlanta", "fase": "Dieciseisavos de Final" },
+        { "equipo1": "BEL", "equipo2": "CPV", "fecha": "2026-07-01", "estadio": "Seattle", "fase": "Dieciseisavos de Final" },
+        { "equipo1": "TUR", "equipo2": "AUT", "fecha": "2026-07-01", "estadio": "San Francisco", "fase": "Dieciseisavos de Final" },
+
+        { "equipo1": "ESP", "equipo2": "ALG", "fecha": "2026-07-02", "estadio": "Los Angeles", "fase": "Dieciseisavos de Final" },
+        { "equipo1": "COL", "equipo2": "CRO", "fecha": "2026-07-02", "estadio": "Toronto", "fase": "Dieciseisavos de Final" },
+        { "equipo1": "SUI", "equipo2": "EGY", "fecha": "2026-07-02", "estadio": "Vancouver", "fase": "Dieciseisavos de Final" },
+
+        { "equipo1": "USA", "equipo2": "IRN", "fecha": "2026-07-03", "estadio": "Dallas", "fase": "Dieciseisavos de Final" },
+        { "equipo1": "ARG", "equipo2": "URU", "fecha": "2026-07-03", "estadio": "Miami", "fase": "Dieciseisavos de Final" },
+        { "equipo1": "POR", "equipo2": "SEN", "fecha": "2026-07-03", "estadio": "Kansas City", "fase": "Dieciseisavos de Final" },
+
+        { "equipo1": "KOR", "equipo2": "MAR", "fecha": "2026-07-04", "estadio": "Houston", "fase": "Octavos de Final" },
+        { "equipo1": "GER", "equipo2": "FRA", "fecha": "2026-07-04", "estadio": "Philadelphia", "fase": "Octavos de Final" },
+
+        { "equipo1": "BRA", "equipo2": "NOR", "fecha": "2026-07-05", "estadio": "New York / New Jersey", "fase": "Octavos de Final" },
+        { "equipo1": "MEX", "equipo2": "ENG", "fecha": "2026-07-05", "estadio": "Ciudad de México", "fase": "Octavos de Final" },
+
+        { "equipo1": "COL", "equipo2": "ESP", "fecha": "2026-07-06", "estadio": "Dallas", "fase": "Octavos de Final" },
+        { "equipo1": "TUR", "equipo2": "BEL", "fecha": "2026-07-06", "estadio": "Seattle", "fase": "Octavos de Final" },
+
+        { "equipo1": "URU", "equipo2": "USA", "fecha": "2026-07-07", "estadio": "Atlanta", "fase": "Octavos de Final" },
+        { "equipo1": "EGY", "equipo2": "POR", "fecha": "2026-07-07", "estadio": "Vancouver", "fase": "Octavos de Final" },
+
+        { "equipo1": "FRA", "equipo2": "MAR", "fecha": "2026-07-09", "estadio": "Boston", "fase": "Cuartos de Final" },
+        
+        { "equipo1": "ESP", "equipo2": "TUR", "fecha": "2026-07-10", "estadio": "Los Angeles", "fase": "Cuartos de Final" },
+
+        { "equipo1": "BRA", "equipo2": "ENG", "fecha": "2026-07-11", "estadio": "Miami", "fase": "Cuartos de Final" },
+        { "equipo1": "URU", "equipo2": "POR", "fecha": "2026-07-11", "estadio": "Kansas City", "fase": "Cuartos de Final" },
+
+        { "equipo1": "FRA", "equipo2": "ESP", "fecha": "2026-07-14", "estadio": "Dallas", "fase": "Semifinales" },
+
+        { "equipo1": "BRA", "equipo2": "POR", "fecha": "2026-07-15", "estadio": "Atlanta", "fase": "Semifinales" },
+
+        { "equipo1": "FRA", "equipo2": "BRA", "fecha": "2026-07-18", "estadio": "Miami", "fase": "Tercer Puesto" },
+
+        { "equipo1": "ESP", "equipo2": "POR", "fecha": "2026-07-19", "estadio": "New York / New Jersey", "fase": "Final" }
+
+    ]
+                
+}

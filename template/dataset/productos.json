@@ -1,0 +1,16 @@
+{
+    "productos": [
+        { "nombre": "Hot Dog", "precio": 7.99, "lote": 2000, "costo_lote": 4200, "tasa_consumo": 0.30 },
+        { "nombre": "Cheeseburger", "precio": 17.99, "lote": 600, "costo_lote": 2600, "tasa_consumo": 0.15 },
+        { "nombre": "Pizza slice", "precio": 11.49, "lote": 1200, "costo_lote": 3250, "tasa_consumo": 0.18 },
+
+        { "nombre": "Papas Lay's", "precio": 7.49, "lote": 2500, "costo_lote": 5100, "tasa_consumo": 0.25 },
+        { "nombre": "Popcorn", "precio": 8.49, "lote": 1800, "costo_lote": 4500, "tasa_consumo": 0.22 },
+
+        { "nombre": "Corona Extra 24 oz", "precio": 16.49, "lote": 500, "costo_lote": 2950, "tasa_consumo": 0.30 },
+        { "nombre": "Coca-Cola 24 oz", "precio": 8.99, "lote": 1600, "costo_lote": 3900, "tasa_consumo": 0.27 },
+        { "nombre": "Red Bull 8.4 oz", "precio": 6.99, "lote": 1000, "costo_lote": 2800, "tasa_consumo": 0.09 }
+
+    ]
+}
+
